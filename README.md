@@ -62,7 +62,7 @@ gradlew.bat build
 
 ---
 
-*Опубликовано автором:* [DevPlayer](https://github.com/vetmolol)
+*Опубликовано автором:* [vetmolol](https://github.com/vetmolol)
 
 ---
 
@@ -130,4 +130,4 @@ The built artifact will appear in `build/libs/`. Place the resulting `.jar` into
 
 ---
 
-Published by: [DevPlayer](https://github.com/vetmolol)
+Published by: [vetmolol](https://github.com/vetmolol)
